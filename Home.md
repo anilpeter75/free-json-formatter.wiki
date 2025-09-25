@@ -31,7 +31,6 @@ const input = '{"name":"Alice","age":25}';
 console.log(format(input));
 
 ```
-### 3. **JSON Tools**
 # JSON Tools
 This toolkit includes multiple JSON utilities:
 
@@ -50,10 +49,11 @@ Create valid JSON from plain English prompts and turn it into a live mock API.
 🔗 Try it here: [AI JSON Generator](https://formatjsononline.com/ai-json-generator)
 
 ### Example
-Prompt:An array of 3 users with name, email, and ID
 
 Output:
 ```json
+Prompt:An array of 3 users with name, email, and ID
+
 [
   { "id": 1, "name": "Alice", "email": "alice@example.com" },
   { "id": 2, "name": "Bob", "email": "bob@example.com" },
@@ -61,10 +61,7 @@ Output:
 ]
 
 ---
-
-### 5. **Contributing**
 ```
-
 
 # Contributing
 We welcome contributions!  
