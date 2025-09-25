@@ -15,34 +15,6 @@ A fast, free, and privacy-focused tool to format, validate, and transform JSON d
 ---
 👉 See: [Getting Started](./Getting-Started) | [JSON Tools](./JSON-Tools) | [AI JSON Generator](./AI-JSON-Generator)
 
-# Getting Started
-Install the npm package or use the free online tool.
-
-### Online Tool
-Visit [Format JSON Online](https://formatjsononline.com) — no signup required.  
-
-### npm Package
-```
-npm install json-formatter-tool
-
-const { format } = require("json-formatter-tool");
-
-const input = '{"name":"Alice","age":25}';
-console.log(format(input));
-
-```
-# JSON Tools
-This toolkit includes multiple JSON utilities:
-
-- [JSON Formatter](https://formatjsononline.com/json-formatter)  
-- [JSON Validator](https://formatjsononline.com/json-validator)  
-- [JSON Minifier](https://formatjsononline.com/json-minify)  
-- [JSON to CSV](https://formatjsononline.com/json-to-csv)  
-- [JSON to Excel](https://formatjsononline.com/json-to-excel)  
-- [Excel to JSON](https://formatjsononline.com/excel-to-json)  
-- [JSON to XML](https://formatjsononline.com/json-to-xml)  
-
-Each page works **directly in your browser** — no data sent to servers.
 
 # AI JSON Generator
 Create valid JSON from plain English prompts and turn it into a live mock API.
