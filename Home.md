@@ -22,7 +22,7 @@ Install the npm package or use the free online tool.
 Visit [Format JSON Online](https://formatjsononline.com) — no signup required.  
 
 ### npm Package
-```bash
+```
 npm install json-formatter-tool
 
 const { format } = require("json-formatter-tool");
@@ -34,7 +34,7 @@ console.log(format(input));
 
 ### 3. **JSON Tools**
 Explain each feature with links.  
-```md
+```
 
 # JSON Tools
 This toolkit includes multiple JSON utilities:
