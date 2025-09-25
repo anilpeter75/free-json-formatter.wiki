@@ -30,12 +30,8 @@ const { format } = require("json-formatter-tool");
 const input = '{"name":"Alice","age":25}';
 console.log(format(input));
 
----
-
-### 3. **JSON Tools**
-Explain each feature with links.  
 ```
-
+### 3. **JSON Tools**
 # JSON Tools
 This toolkit includes multiple JSON utilities:
 
@@ -67,7 +63,9 @@ Output:
 ---
 
 ### 5. **Contributing**
-```md
+```
+
+
 # Contributing
 We welcome contributions!  
 
