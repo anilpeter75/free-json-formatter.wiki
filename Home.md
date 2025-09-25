@@ -35,6 +35,7 @@ console.log(format(input));
 ### 3. **JSON Tools**
 Explain each feature with links.  
 ```md
+
 # JSON Tools
 This toolkit includes multiple JSON utilities:
 
